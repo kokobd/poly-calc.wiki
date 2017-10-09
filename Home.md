@@ -1,5 +1,8 @@
 Welcome to the poly-calc wiki!
 
-Currently we have the following guides:
-+ Build Guide
+# User Guides
+
+# Developer Guides
+
++ [Build Guide](https://github.com/zelinf/poly-calc/wiki/Build-Guide)
 + Development Guide
