@@ -19,5 +19,11 @@ make
 If you are on a windows system with Visual Studio installed, the generated build system is usually a VS solution.
 Open the solution in Visual Studio, then build it from within VS.
 
+To run tests, executes
+```sh
+ctest
+```
+in the build directory.
+
 You can explicitly choose the generated build system with `-G` option to `cmake`. A list of supported generators
 is listed [here](https://cmake.org/cmake/help/v3.8/manual/cmake-generators.7.html) on CMake's official site.
